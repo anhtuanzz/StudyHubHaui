@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:id="@+id/btnBack" android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_back" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Yêu cầu hỗ trợ" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Bạn cần trợ giúp?" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" />
+
+    <EditText android:id="@+id/edtSupportTitle" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:hint="Nhập tiêu đề yêu cầu" android:paddingHorizontal="12dp" android:textSize="13sp" />
+    <EditText android:id="@+id/edtSupportContent" android:layout_width="match_parent" android:layout_height="72dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input_field" android:gravity="top" android:hint="Mô tả chi tiết vấn đề..." android:padding="10dp" android:textSize="13sp" />
+
+    <TextView android:id="@+id/btnSendSupport" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="10dp" android:background="@drawable/bg_button_orange" android:gravity="center" android:text="Gửi yêu cầu" android:textColor="@color/bg_white" android:textSize="14sp" android:textStyle="bold" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Yêu cầu của tôi" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSupportTickets"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1" />
+</LinearLayout>

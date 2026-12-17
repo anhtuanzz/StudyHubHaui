@@ -1,0 +1,314 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="vn.edu.haui.studyhub"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.13.0] E:\AndroidData\.gradle\caches\transforms-4\c8161dfd09f2d118715a473e02aaa84c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+12        android:name="vn.edu.haui.studyhub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.13.0] E:\AndroidData\.gradle\caches\transforms-4\c8161dfd09f2d118715a473e02aaa84c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.13.0] E:\AndroidData\.gradle\caches\transforms-4\c8161dfd09f2d118715a473e02aaa84c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="vn.edu.haui.studyhub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.13.0] E:\AndroidData\.gradle\caches\transforms-4\c8161dfd09f2d118715a473e02aaa84c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.13.0] E:\AndroidData\.gradle\caches\transforms-4\c8161dfd09f2d118715a473e02aaa84c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:4:5-54:19
+18        android:allowBackup="true"
+18-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.13.0] E:\AndroidData\.gradle\caches\transforms-4\c8161dfd09f2d118715a473e02aaa84c\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="@string/app_name"
+22-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:6:9-41
+23        android:supportsRtl="true"
+23-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:7:9-35
+24        android:testOnly="true"
+25        android:theme="@style/Theme.StudyHubHaUI" >
+25-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:8:9-50
+26
+27        <!-- Auth -->
+28        <activity
+28-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:11:9-18:20
+29            android:name="vn.edu.haui.studyhub.ui.auth.LoginActivity"
+29-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:12:13-50
+30            android:exported="true" >
+30-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:13:13-36
+31            <intent-filter>
+31-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:14:13-17:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:15:17-69
+32-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:15:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:16:17-77
+34-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:16:27-74
+35            </intent-filter>
+36        </activity>
+37        <activity
+37-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:19:9-87
+38            android:name="vn.edu.haui.studyhub.ui.auth.RegisterActivity"
+38-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:19:19-59
+39            android:exported="false" />
+39-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:19:60-84
+40        <activity
+40-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:20:9-89
+41            android:name="vn.edu.haui.studyhub.ui.auth.AdminLoginActivity"
+41-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:20:19-61
+42            android:exported="false" />
+42-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:20:62-86
+43
+44        <!-- Student Flow -->
+45        <activity
+45-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:23:9-93
+46            android:name="vn.edu.haui.studyhub.ui.student.StudentMainActivity"
+46-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:23:19-65
+47            android:exported="false" />
+47-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:23:66-90
+48        <activity
+48-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:24:9-95
+49            android:name="vn.edu.haui.studyhub.ui.student.PackageDetailActivity"
+49-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:24:19-67
+50            android:exported="false" />
+50-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:24:68-92
+51        <activity
+51-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:25:9-91
+52            android:name="vn.edu.haui.studyhub.ui.student.FavoritesActivity"
+52-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:25:19-63
+53            android:exported="false" />
+53-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:25:64-88
+54        <activity
+54-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:26:9-90
+55            android:name="vn.edu.haui.studyhub.ui.student.CheckoutActivity"
+55-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:26:19-62
+56            android:exported="false" />
+56-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:26:63-87
+57        <activity
+57-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:27:9-91
+58            android:name="vn.edu.haui.studyhub.ui.student.QrPaymentActivity"
+58-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:27:19-63
+59            android:exported="false" />
+59-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:27:64-88
+60        <activity
+60-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:28:9-94
+61            android:name="vn.edu.haui.studyhub.ui.student.OrderHistoryActivity"
+61-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:28:19-66
+62            android:exported="false" />
+62-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:28:67-91
+63        <activity
+63-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:29:9-99
+64            android:name="vn.edu.haui.studyhub.ui.student.PurchasedPackagesActivity"
+64-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:29:19-71
+65            android:exported="false" />
+65-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:29:72-96
+66        <activity
+66-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:30:9-90
+67            android:name="vn.edu.haui.studyhub.ui.student.LearningActivity"
+67-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:30:19-62
+68            android:exported="false" />
+68-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:30:63-87
+69        <activity
+69-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:31:9-86
+70            android:name="vn.edu.haui.studyhub.ui.student.QuizActivity"
+70-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:31:19-58
+71            android:exported="false" />
+71-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:31:59-83
+72        <activity
+72-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:32:9-88
+73            android:name="vn.edu.haui.studyhub.ui.student.ReviewActivity"
+73-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:32:19-60
+74            android:exported="false" />
+74-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:32:61-85
+75        <activity
+75-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:33:9-89
+76            android:name="vn.edu.haui.studyhub.ui.student.SupportActivity"
+76-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:33:19-61
+77            android:exported="false" />
+77-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:33:62-86
+78        <activity
+78-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:34:9-89
+79            android:name="vn.edu.haui.studyhub.ui.student.ChatBotActivity"
+79-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:34:19-61
+80            android:exported="false" />
+80-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:34:62-86
+81        <activity
+81-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:35:9-93
+82            android:name="vn.edu.haui.studyhub.ui.student.ProfileEditActivity"
+82-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:35:19-65
+83            android:exported="false" />
+83-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:35:66-90
+84
+85        <!-- Admin Flow -->
+86        <activity
+86-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:38:9-89
+87            android:name="vn.edu.haui.studyhub.ui.admin.AdminMainActivity"
+87-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:38:19-61
+88            android:exported="false" />
+88-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:38:62-86
+89        <activity
+89-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:39:9-96
+90            android:name="vn.edu.haui.studyhub.ui.admin.AdminPackageFormActivity"
+90-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:39:19-68
+91            android:exported="false" />
+91-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:39:69-93
+92        <activity
+92-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:40:9-92
+93            android:name="vn.edu.haui.studyhub.ui.admin.AdminContentActivity"
+93-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:40:19-64
+94            android:exported="false" />
+94-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:40:65-89
+95        <activity
+95-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:41:9-97
+96            android:name="vn.edu.haui.studyhub.ui.admin.AdminMaterialFormActivity"
+96-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:41:19-69
+97            android:exported="false" />
+97-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:41:70-94
+98        <activity
+98-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:42:9-93
+99            android:name="vn.edu.haui.studyhub.ui.admin.AdminQuizFormActivity"
+99-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:42:19-65
+100            android:exported="false" />
+100-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:42:66-90
+101        <activity
+101-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:43:9-96
+102            android:name="vn.edu.haui.studyhub.ui.admin.AdminOrderDetailActivity"
+102-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:43:19-68
+103            android:exported="false" />
+103-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:43:69-93
+104        <activity
+104-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:44:9-90
+105            android:name="vn.edu.haui.studyhub.ui.admin.AdminUsersActivity"
+105-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:44:19-62
+106            android:exported="false" />
+106-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:44:63-87
+107        <activity
+107-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:45:9-95
+108            android:name="vn.edu.haui.studyhub.ui.admin.AdminUserDetailActivity"
+108-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:45:19-67
+109            android:exported="false" />
+109-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:45:68-92
+110        <activity
+110-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:46:9-93
+111            android:name="vn.edu.haui.studyhub.ui.admin.AdminVouchersActivity"
+111-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:46:19-65
+112            android:exported="false" />
+112-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:46:66-90
+113        <activity
+113-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:47:9-96
+114            android:name="vn.edu.haui.studyhub.ui.admin.AdminVoucherFormActivity"
+114-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:47:19-68
+115            android:exported="false" />
+115-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:47:69-93
+116        <activity
+116-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:48:9-92
+117            android:name="vn.edu.haui.studyhub.ui.admin.AdminReviewsActivity"
+117-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:48:19-64
+118            android:exported="false" />
+118-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:48:65-89
+119        <activity
+119-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:49:9-92
+120            android:name="vn.edu.haui.studyhub.ui.admin.AdminSupportActivity"
+120-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:49:19-64
+121            android:exported="false" />
+121-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:49:65-89
+122        <activity
+122-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:50:9-97
+123            android:name="vn.edu.haui.studyhub.ui.admin.AdminSupportReplyActivity"
+123-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:50:19-69
+124            android:exported="false" />
+124-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:50:70-94
+125        <activity
+125-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:51:9-89
+126            android:name="vn.edu.haui.studyhub.ui.admin.AdminChatActivity"
+126-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:51:19-61
+127            android:exported="false" />
+127-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:51:62-86
+128        <activity
+128-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:52:9-96
+129            android:name="vn.edu.haui.studyhub.ui.admin.AdminStatsDetailActivity"
+129-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:52:19-68
+130            android:exported="false" />
+130-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:52:69-93
+131        <activity
+131-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:53:9-97
+132            android:name="vn.edu.haui.studyhub.ui.admin.AdminReportExportActivity"
+132-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:53:19-69
+133            android:exported="false" />
+133-->E:\downloads\StudyHubHaUI_AndroidStudio-v3-updated\StudyHubHaUI\app\src\main\AndroidManifest.xml:53:70-94
+134
+135        <provider
+135-->[androidx.emoji2:emoji2:1.3.0] E:\AndroidData\.gradle\caches\transforms-4\c0225e375f0cff539ab708399043e7d5\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+136            android:name="androidx.startup.InitializationProvider"
+136-->[androidx.emoji2:emoji2:1.3.0] E:\AndroidData\.gradle\caches\transforms-4\c0225e375f0cff539ab708399043e7d5\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+137            android:authorities="vn.edu.haui.studyhub.androidx-startup"
+137-->[androidx.emoji2:emoji2:1.3.0] E:\AndroidData\.gradle\caches\transforms-4\c0225e375f0cff539ab708399043e7d5\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+138            android:exported="false" >
+138-->[androidx.emoji2:emoji2:1.3.0] E:\AndroidData\.gradle\caches\transforms-4\c0225e375f0cff539ab708399043e7d5\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+139            <meta-data
+139-->[androidx.emoji2:emoji2:1.3.0] E:\AndroidData\.gradle\caches\transforms-4\c0225e375f0cff539ab708399043e7d5\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+140                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+140-->[androidx.emoji2:emoji2:1.3.0] E:\AndroidData\.gradle\caches\transforms-4\c0225e375f0cff539ab708399043e7d5\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+141                android:value="androidx.startup" />
+141-->[androidx.emoji2:emoji2:1.3.0] E:\AndroidData\.gradle\caches\transforms-4\c0225e375f0cff539ab708399043e7d5\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+142            <meta-data
+142-->[androidx.lifecycle:lifecycle-process:2.6.2] E:\AndroidData\.gradle\caches\transforms-4\008d0a6354fb21c9dcebaafb45d66930\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+143                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+143-->[androidx.lifecycle:lifecycle-process:2.6.2] E:\AndroidData\.gradle\caches\transforms-4\008d0a6354fb21c9dcebaafb45d66930\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+144                android:value="androidx.startup" />
+144-->[androidx.lifecycle:lifecycle-process:2.6.2] E:\AndroidData\.gradle\caches\transforms-4\008d0a6354fb21c9dcebaafb45d66930\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+145            <meta-data
+145-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+146                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+146-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+147                android:value="androidx.startup" />
+147-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+148        </provider>
+149
+150        <receiver
+150-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+151            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+151-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+152            android:directBootAware="false"
+152-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+153            android:enabled="true"
+153-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+154            android:exported="true"
+154-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+155            android:permission="android.permission.DUMP" >
+155-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+156            <intent-filter>
+156-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+157                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+157-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+157-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+158            </intent-filter>
+159            <intent-filter>
+159-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+160                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+160-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+160-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+161            </intent-filter>
+162            <intent-filter>
+162-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+163                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+164            </intent-filter>
+165            <intent-filter>
+165-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+166                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+166-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+166-->[androidx.profileinstaller:profileinstaller:1.3.1] E:\AndroidData\.gradle\caches\transforms-4\6e697168a23485e7a34033a714843d50\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+167            </intent-filter>
+168        </receiver>
+169    </application>
+170
+171</manifest>

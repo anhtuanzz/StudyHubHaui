@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:id="@+id/btnBack" android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_back" />
+        <TextView android:id="@+id/tvAdmOrderTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Chi tiết đơn DH001" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_card_stroke" android:orientation="vertical" android:padding="14dp">
+        <TextView android:id="@+id/tvAdmOrderInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="5dp" android:text="Sinh viên: SV001" android:textColor="@color/text_primary" android:textSize="13sp" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Chi tiết đơn hàng" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_card_stroke" android:orientation="vertical" android:padding="14dp">
+        <TextView android:id="@+id/tvAdmOrderItems" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="5dp" android:text="Gói ôn thi Java x1" android:textColor="@color/text_primary" android:textSize="13sp" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Thanh toán" android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/bg_card_stroke" android:orientation="vertical" android:padding="14dp">
+        <TextView android:id="@+id/tvAdmPaymentInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="5dp" android:text="Mã thanh toán: TT001" android:textColor="@color/text_primary" android:textSize="13sp" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <TextView android:id="@+id/btnMarkPaidAdmin" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_button_orange" android:gravity="center" android:text="Cập nhật trạng thái Đã thanh toán" android:textColor="@color/bg_white" android:textSize="14sp" android:textStyle="bold" />
+</LinearLayout>

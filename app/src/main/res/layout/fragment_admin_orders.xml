@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Quản lý đơn hàng" android:textColor="@color/text_primary" android:textSize="19sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Đơn hàng và trạng thái thanh toán" android:textColor="@color/text_secondary" android:textSize="12sp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+        <TextView android:id="@+id/chipAdmOrderAll" android:layout_width="wrap_content" android:layout_height="32dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_button_orange" android:gravity="center" android:paddingHorizontal="14dp" android:text="Tất cả" android:textColor="@color/bg_white" android:textSize="12sp" android:textStyle="bold" />
+        <TextView android:id="@+id/chipAdmOrderPaid" android:layout_width="wrap_content" android:layout_height="32dp" android:layout_marginEnd="8dp" android:background="@drawable/bg_button_outline_orange" android:gravity="center" android:paddingHorizontal="14dp" android:text="Đã thanh toán" android:textColor="@color/text_primary" android:textSize="12sp" />
+        <TextView android:id="@+id/chipAdmOrderPending" android:layout_width="wrap_content" android:layout_height="32dp" android:background="@drawable/bg_button_outline_orange" android:gravity="center" android:paddingHorizontal="14dp" android:text="Chờ thanh toán" android:textColor="@color/text_primary" android:textSize="12sp" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvAdminOrders" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="12dp" android:layout_weight="1" />
+</LinearLayout>

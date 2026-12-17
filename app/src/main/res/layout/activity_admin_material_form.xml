@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:id="@+id/btnBack" android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_back" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Thêm / sửa học liệu" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Tiêu đề" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+    <EditText android:id="@+id/edtMatTitle" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:hint="Nhập tiêu đề học liệu" android:paddingHorizontal="12dp" android:textSize="14sp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Loại học liệu" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+    <EditText android:id="@+id/edtMatType" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:text="PDF" android:textSize="14sp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Đường dẫn" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+    <EditText android:id="@+id/edtMatUrl" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:text="https://studyhub.haui.edu.vn/tai-lieu.pdf" android:textSize="14sp" />
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <TextView android:id="@+id/btnSaveMaterial" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_button_orange" android:gravity="center" android:text="Lưu học liệu" android:textColor="@color/bg_white" android:textSize="15sp" android:textStyle="bold" />
+</LinearLayout>

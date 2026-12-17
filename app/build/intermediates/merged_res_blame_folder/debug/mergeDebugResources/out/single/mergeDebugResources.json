@@ -1,0 +1,346 @@
+[
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_qr_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_qr_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_study_package.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_study_package.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_banner_gradient.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_banner_gradient.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_login.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_login.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_cap_white.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_cap_white.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_person.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/menu_menu_student_bottom.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/menu/menu_student_bottom.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_shield_white.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_shield_white.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_admin_home.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_admin_home.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pill_green.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pill_green.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_review.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_review.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_material_form.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_material_form.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pill_red.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pill_red.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_cart.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_cart.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_student_main.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_student_main.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_chart.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_chart.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_order_history.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_order_history.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_circle_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_circle_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_cart.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_cart.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_admin_orders.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_admin_orders.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_button_soft_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_button_soft_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_login.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_profile.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_cart.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_cart.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_order.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_order.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_button_outline_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_button_outline_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_student_home.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_student_home.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_support.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_support.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_admin_packages.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_admin_packages.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_back.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_content.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_content.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_heart_filled.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_heart_filled.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_chat_message.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_chat_message.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_home.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_card_stroke.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_card_stroke.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_review.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_review.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_package_detail.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_package_detail.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_support_reply.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_support_reply.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pastel_amber_card.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pastel_amber_card.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_admin_reports.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_admin_reports.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_support.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_support.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_catalog.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_catalog.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_qr_payment.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_qr_payment.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_sparkles_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_sparkles_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_material.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_material.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_input_field.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_checkout.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_checkout.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_chatbot.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_chatbot.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_order_detail.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_order_detail.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_heart.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pill_amber.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pill_amber.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_voucher_form.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_voucher_form.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_orders.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_orders.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_chat_user.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_chat_user.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_search.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_main.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_main.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_register.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_register.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_admin_generic_card.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_admin_generic_card.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_learning.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_learning.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_favorites.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_favorites.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_admin_package.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_admin_package.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_admin_more.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_admin_more.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_fragment_catalog.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_button_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_button_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_profile_edit.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_profile_edit.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_package_form.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_package_form.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_filter.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pill_white.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pill_white.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_stats_detail.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_stats_detail.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_quiz.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_card_selected_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_card_selected_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_doc_orange.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_doc_orange.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pill_orange_soft.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pill_orange_soft.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_list_generic.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_list_generic.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_report_export.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_report_export.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pastel_lavender_card.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pastel_lavender_card.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_admin_quiz_form.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_admin_quiz_form.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_activity_purchased_packages.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/activity_purchased_packages.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_chat_bot.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_chat_bot.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_more.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_more.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pastel_mint_card.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pastel_mint_card.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_ic_dashboard.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_pastel_orange_card.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_pastel_orange_card.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/menu_menu_admin_bottom.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/menu/menu_admin_bottom.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/drawable_bg_logo_square.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/drawable/bg_logo_square.xml"
+    },
+    {
+        "merged": "vn.edu.haui.studyhub.app-debug-32:/layout_item_enrolled_package.xml.flat",
+        "source": "vn.edu.haui.studyhub.app-main-34:/layout/item_enrolled_package.xml"
+    }
+]

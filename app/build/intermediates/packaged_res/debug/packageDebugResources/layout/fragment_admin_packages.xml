@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Quản lý gói học" android:textColor="@color/text_primary" android:textSize="19sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tạo mới, chỉnh sửa và cập nhật trạng thái" android:textColor="@color/text_secondary" android:textSize="12sp" />
+
+    <EditText android:id="@+id/edtAdminSearchPkg" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input_field" android:hint="Tìm kiếm gói học..." android:paddingHorizontal="12dp" android:textSize="13sp" />
+
+    <TextView android:id="@+id/btnAddNewPackage" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="10dp" android:background="@drawable/bg_button_orange" android:gravity="center" android:text="+ Thêm gói học" android:textColor="@color/bg_white" android:textSize="14sp" android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvAdminPackages"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1" />
+</LinearLayout>

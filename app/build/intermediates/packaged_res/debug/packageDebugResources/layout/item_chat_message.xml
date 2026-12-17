@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvChatUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:background="@drawable/bg_chat_user"
+        android:maxWidth="260dp"
+        android:padding="12dp"
+        android:text="Gợi ý gói ôn thi Java"
+        android:textColor="@color/bg_white"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/boxChatBot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:background="@drawable/bg_chat_bot"
+        android:maxWidth="280dp"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvChatBot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chào Anh Tuấn! Bạn muốn tìm gói học hay cần hỗ trợ về học tập?"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:id="@+id/cardChatRecommended"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_pastel_orange_card"
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:visibility="gone">
+
+            <TextView android:id="@+id/tvChatRecTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gói ôn thi Java" android:textColor="@color/text_primary" android:textSize="13sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvChatRecPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="99.000 đ" android:textColor="@color/orange_primary" android:textSize="12sp" android:textStyle="bold" />
+            <TextView android:id="@+id/btnChatViewDetail" android:layout_width="match_parent" android:layout_height="32dp" android:layout_marginTop="6dp" android:background="@drawable/bg_button_orange" android:gravity="center" android:text="Xem chi tiết gói" android:textColor="@color/bg_white" android:textSize="11sp" android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

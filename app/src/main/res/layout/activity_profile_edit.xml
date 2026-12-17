@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_cream"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:id="@+id/btnBack" android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_back" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Cập nhật hồ sơ" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="12dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mã sinh viên" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+            <EditText android:id="@+id/edtEditMaSv" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:enabled="false" android:paddingHorizontal="12dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Họ tên" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+            <EditText android:id="@+id/edtEditName" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Ngày sinh" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+            <EditText android:id="@+id/edtEditDob" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Giới tính" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+            <EditText android:id="@+id/edtEditGender" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Số điện thoại" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+            <EditText android:id="@+id/edtEditPhone" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Email" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+            <EditText android:id="@+id/edtEditEmail" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Trường đại học" android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold" />
+            <EditText android:id="@+id/edtEditSchool" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp" android:background="@drawable/bg_input_field" android:paddingHorizontal="12dp" android:textSize="14sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView android:id="@+id/btnSaveProfile" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="12dp" android:background="@drawable/bg_button_orange" android:gravity="center" android:text="Lưu thông tin" android:textColor="@color/bg_white" android:textSize="15sp" android:textStyle="bold" />
+</LinearLayout>
